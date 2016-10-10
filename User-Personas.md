@@ -11,7 +11,7 @@ User Personas to represent the different types of end-user who may use the Swarm
 **Age:** Around 30
 
 ### **Description:**
-Eric is an accomplished game developer who enjoys experimenting with new technology. He has experience incorporating external technology into his projects, and has an interest in parallel programming.
+Erik is an accomplished game developer who enjoys experimenting with new technology. He has experience incorporating external technology into his projects, and has an interest in parallel programming.
 
 ## **Persona 2**
 
