@@ -4,7 +4,7 @@ User Personas to represent the different types of end-user who may use the Swarm
 
 ## **Primary Persona**
 
-**Name:** Eric Rickardson
+**Name:** Erik Rickardson
 
 **Role:** Game Developer
 
